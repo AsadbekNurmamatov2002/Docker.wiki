@@ -92,9 +92,11 @@ Izolyatsiya - Konteynerlar bir-biridan ajratilgan
 Qayta ishlab chiqarish - Rasmlarga osongina kirish va qayta foydalanish mumkin.
 
 Resurs samaradorligi - Konteynerlar asosiy kompyuterning yadrosini baham ko'radi, bu esa unumdorlikni oshiradi.__
-__4-savol: Docker jurnallari nima?__
+
+***
+ __4-savol: Docker jurnallari nima?__
 -Docker demoni va Docker konteynerlari docker jurnallarini matnli xabarlar ko'rinishida yaratadi, bu sizga muammolarni bartaraf etishda, ilovalaringiz ishlashini kuzatishda va Docker muhitingiz holati haqida ma'lumot to'plashda yordam beradi.-
-__5-savol: Docker Build nima?__
+>__5-savol: Docker Build nima?__
 Docker build - bu Dockerfile yordamida docker tasvirini yaratish uchun ishlatiladigan buyruq.
 __6-savol: Docker Ubuntu nima?__
 "Docker Ubuntu" - Ubuntu-ga asoslangan operatsion tizimlar bilan Docker xizmatidan foydalanish uchun ishlatiladigan atama. Running Docker mashhur Linux tarqatish Ubuntu uchun eng mos keladi.
