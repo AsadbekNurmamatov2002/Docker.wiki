@@ -82,22 +82,22 @@ AWS Amazon Elastik Konteyner Xizmatini (Amazon ECS) taqdim etadi, bu to'liq bosh
 >
 ***
 * __1-savol: Qisqasi Docker Hub nima?__
-* __Docker Hub - bu foydalanuvchi/ishlab chiquvchilar o'zlari yaratgan tizim tasvirlarini saqlashi va almashishi va ularni boshqa dasturiy ta'minot ishlab chiquvchilari uchun tasvirlarga osongina kirish va qayta foydalanishga imkon beradigan umumiy ro'yxatga olish kitobidir.__
+ __Docker Hub - bu foydalanuvchi/ishlab chiquvchilar o'zlari yaratgan tizim tasvirlarini saqlashi va almashishi va ularni boshqa dasturiy ta'minot ishlab chiquvchilari uchun tasvirlarga osongina kirish va qayta foydalanishga imkon beradigan umumiy ro'yxatga olish kitobidir.__
 * __2-savol: Docker Hub-dan foydalanish uchun nima kerak?__
-* -Docker Hub-dan foydalanish uchun foydalanuvchi Docker Hub platformasida hisob qaydnomasiga ega bo'lishi kerak. Agar sizda Docker Hub-da hisob * qaydnomangiz bo'lmasa, uni qo'shiq qilib yaratishingiz mumkin. Docker-da hisob qaydnomangiz bo'lgandan so'ng, siz Docker Hub-ga va undan rasmlarni surish * va tortish kabi operatsiyalarni bajarishingiz mumkin.-
+ -Docker Hub-dan foydalanish uchun foydalanuvchi Docker Hub platformasida hisob qaydnomasiga ega bo'lishi kerak. Agar sizda Docker Hub-da hisob  qaydnomangiz bo'lmasa, uni qo'shiq qilib yaratishingiz mumkin. Docker-da hisob qaydnomangiz bo'lgandan so'ng, siz Docker Hub-ga va undan rasmlarni surish  va tortish kabi operatsiyalarni bajarishingiz mumkin.-
 * __Dockerning afzalliklari nimada?__
-* _Portativlik - Har qanday mashinada ishlaydi
+       _Portativlik - Har qanday mashinada ishlaydi
 
-* Izolyatsiya - Konteynerlar bir-biridan ajratilgan
+        Izolyatsiya - Konteynerlar bir-biridan ajratilgan
 
-* Qayta ishlab chiqarish - Rasmlarga osongina kirish va qayta foydalanish mumkin.
+        Qayta ishlab chiqarish - Rasmlarga osongina kirish va qayta foydalanish mumkin.
 
-* Resurs samaradorligi - Konteynerlar asosiy kompyuterning yadrosini baham ko'radi, bu esa unumdorlikni oshiradi.__
+        Resurs samaradorligi - Konteynerlar asosiy kompyuterning yadrosini baham ko'radi, bu esa unumdorlikni oshiradi.__
 
 
 *  __4-savol: Docker jurnallari nima?__
-* -Docker demoni va Docker konteynerlari docker jurnallarini matnli xabarlar ko'rinishida yaratadi, bu sizga muammolarni bartaraf etishda, ilovalaringiz * ishlashini kuzatishda va Docker muhitingiz holati haqida ma'lumot to'plashda yordam beradi.-
+-Docker demoni va Docker konteynerlari docker jurnallarini matnli xabarlar ko'rinishida yaratadi, bu sizga muammolarni bartaraf etishda, ilovalaringiz  ishlashini kuzatishda va Docker muhitingiz holati haqida ma'lumot to'plashda yordam beradi.-
 * __5-savol: Docker Build nima?__
-* Docker build - bu Dockerfile yordamida docker tasvirini yaratish uchun ishlatiladigan buyruq.
+ Docker build - bu Dockerfile yordamida docker tasvirini yaratish uchun ishlatiladigan buyruq.
 * __6-savol: Docker Ubuntu nima?__
-* -"Docker Ubuntu" - Ubuntu-ga asoslangan operatsion tizimlar bilan Docker xizmatidan foydalanish uchun ishlatiladigan atama. Running Docker mashhur Linux *tarqatish Ubuntu uchun eng mos keladi.
+ -"Docker Ubuntu" - Ubuntu-ga asoslangan operatsion tizimlar bilan Docker xizmatidan foydalanish uchun ishlatiladigan atama. Running Docker mashhur Linux tarqatish Ubuntu uchun eng mos keladi.
