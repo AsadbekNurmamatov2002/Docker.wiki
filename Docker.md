@@ -86,7 +86,8 @@ AWS Amazon Elastik Konteyner Xizmatini (Amazon ECS) taqdim etadi, bu to'liq bosh
 * __2-savol: Docker Hub-dan foydalanish uchun nima kerak?__
  -Docker Hub-dan foydalanish uchun foydalanuvchi Docker Hub platformasida hisob qaydnomasiga ega bo'lishi kerak. Agar sizda Docker Hub-da hisob  qaydnomangiz bo'lmasa, uni qo'shiq qilib yaratishingiz mumkin. Docker-da hisob qaydnomangiz bo'lgandan so'ng, siz Docker Hub-ga va undan rasmlarni surish  va tortish kabi operatsiyalarni bajarishingiz mumkin.-
 * __Dockerning afzalliklari nimada?__
-       _Portativlik - Har qanday mashinada ishlaydi
+
+        Portativlik - Har qanday mashinada ishlaydi
 
         Izolyatsiya - Konteynerlar bir-biridan ajratilgan
 
